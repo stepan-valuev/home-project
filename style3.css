@@ -1,0 +1,381 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.header {
+  padding: 31px 0;
+  background-color: #e1ede6;
+}
+
+.container{
+  max-width:1140px;
+  padding:0 15px;
+  margin:0 auto;
+}
+
+.header-container{
+  display:flex;
+  justify-content: space-between;
+}
+
+ul{
+  list-style: none;
+}
+
+.header__nav{
+  margin-right: 40px;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  gap:40px;
+}
+
+.header__left{
+  display:flex;
+  align-items:center;
+}
+
+.header__right {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+.nav__link {
+  color: #4c5866;
+  position: relative;
+  font-weight:500;
+  font-size: 23px;
+  line-height: 23px;
+  text-decoration: none;
+  transition: color 0.3s ease-in-out;
+}
+
+.logo{
+  margin-left:15px;
+}
+
+.hero{
+  display: flex;
+  padding-bottom: 20px;
+}
+
+img {
+  max-width: 100%;
+  border-style: none;
+}
+
+.hero__content{
+  padding-top: 145px;
+}
+
+.title{
+  margin: 0;
+  margin-bottom: 20px;
+  font-weight:450;
+  font-size: 75px;
+  line-height: 110%;
+  color:#2c2d35;
+  padding-top: 100px;
+}
+
+.title span{
+  color:#598d66;
+}
+
+.descr{
+  margin: 0;
+  margin-bottom: 60px;
+  font-size: 18px;
+  line-height:150%;
+  color:#86928b;
+}
+
+.container{
+  max-width: 1140px;
+  padding:0 15px;
+  margin:0 auto;
+}
+
+.flex{
+  display:flex;
+}
+
+.hero_link{
+  display:inline-block;
+  padding: 20px 40px;
+  font-size: 20px;
+  text-align:center;
+  color:#598d66;
+  transition: border-color 0.3s ease-in-out, background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+  max-width:225px;
+  border:1px solid currentColor;
+}
+
+a{
+  text-decoration:none;
+}
+
+.container{
+  max-width:1140px;
+  padding: 0 15 px;
+  margin: 0 auto;
+}
+
+.catalog_title{
+  margin-right: 20px;
+  margin:0;
+  font-weight:500;
+  font-size:40px;
+  line-height:110%;
+  color:#2c2d35;
+  font: 'Raleway', sans-serif;
+  syntax: arrow;
+  font-size: 50px;
+}
+
+.catalog_top{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom: 30px;
+}
+
+.catalog_title{
+  margin-right:20px;
+}
+
+.catalog_tabs{
+  display: flex;
+  gap:35px;
+  align-items:center;
+  margin:0;
+  padding:0;
+  list-style-type:none;
+}
+
+catalog_tabs_item{
+  margin-right:34px;
+}
+
+.catalog_btn{
+  border:none;
+  border-radius:20px;
+  padding:10px 21px;
+  font-size:20px;
+  line-height:23px;
+  color:#e1ede6;
+  background-color: #376b44;
+  font-family:inherit;
+}
+
+.catalog{
+  padding-top:50px;
+  padding-bottom:70px;
+}
+
+.product{
+  display:flex;
+  flex-direction:column;
+  padding:20px;
+  height:100%;
+  background:#e1ede6;
+}
+
+.product_content{
+  display: flex;
+  flex-direction:column;
+  flex-grow:1;
+  padding-top: 16px;
+  padding-bottom: 10px;
+}
+
+.product_author{
+  display:inline-block;
+  margin-bottom: 10px;
+  font-size:18px;
+  line-height:21px;
+  color:#86928b;
+}
+
+.product_title{
+  margin:0;
+  margin-bottom:8px;
+  font-weight:500;
+  font-size:30px;
+  line-height:35px;
+  color:#2c2d35;
+}
+
+.product_props{
+  display:inline-block;
+  margin-bottom:30px;
+  font-size:18px;
+  line-height:21px;
+  color:#2c2d35;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 500;
+}
+
+.catalog_list{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  font-family: 'Raleway', sans-serif;
+    font-weight: 500;
+}
+
+.btn {
+  display: inline-block;
+  outline: none;
+  border: 1px solid transparent;
+  padding: 20px 40px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 23px;
+  text-align: center;
+  color: #376b44;
+  transition: border-color 0.3s ease-in-out, background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.newbies_descr {
+  margin: 0;
+  margin-bottom: 20px;
+}
+
+.newbies__content {
+  position: relative;
+  z-index: 5;
+  margin-bottom: 60px;
+  max-width: 540px;
+  font-size: 18px;
+  line-height: 150%;
+  color: white;
+  
+}
+
+.container {
+  max-width: 1140px;
+  padding: 0 15px;
+  margin: 0 auto;
+  
+}
+
+.newbies_title {
+  position: relative;
+  z-index: 5;
+  margin-bottom: 16px;
+  padding-left: 100px;
+  max-width: 521px;
+  color: #fff;
+  background-image: url(star.png);
+  background-position: left center;
+  background-size: 80px 80px;
+  background-repeat: no-repeat;
+  font-size: 35px;
+  font: arial;
+  max-width: 540px;
+}
+
+.newbies {
+  position: relative;
+  overflow: hidden;
+  padding-top: 66px;
+  padding-bottom: 73px;
+  background-image: url(	https://live.verstaem.online/house/img/newbies-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color:white;
+}
+
+.btn_newbies_link {
+  display: inline-block;
+  padding: 20px 40px;
+  font-size: 20px;
+  text-align: center;
+  color: #d9d949;
+  transition: border-color 0.3s ease-in-out, background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+  max-width: 225px;
+  border: 1px solid currentColor;
+
+}
+
+.container {
+  max-width: 1140px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.about_descr {
+  margin: 0;
+  margin-bottom: 20px;
+  font-size: 18px;
+  line-height: 150%;
+  color: #2c2d35;
+  font: sans-serif;
+}
+
+.title {
+  margin: 0;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 110%;
+  color: #2c2d35;
+  font: sans-serif;
+}
+
+.about_title {
+  margin-bottom: 20px;
+}
+
+.about_content {
+  padding-top: 123px;
+  grid-column: 7 span;
+}
+
+.about_image {
+  display:flex;
+  align-items: flex-start;
+}
+
+img {
+  max-width: 100%;
+  border-style: none;
+}
+
+.about_item:not(:last-child) {
+  margin-right: 30px;
+}
+
+.about_team {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.about_descr {
+  margin: 0;
+  margin-bottom: 20px;
+  font-size: 18px;
+  line-height: 150%;
+  color: #2c2d35;
+}
+
+.about {
+  padding: 70px 0;
+}
